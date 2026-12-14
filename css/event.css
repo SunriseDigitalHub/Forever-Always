@@ -1,0 +1,455 @@
+.story-hearder{
+    position: relative;
+    display: flex;
+    align-items: center;               /* centers the text vertically */
+    padding: 90px 0 0 7%;              /* 90px = header height, 7% = space on the left */
+    background: url(../image/brideandgrrom/landscape.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 70vh;
+    min-height: 420px;
+}
+
+.story-hearder::after{
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 160px;
+    background: linear-gradient(to bottom, rgba(0,0,0,.55), transparent);
+    pointer-events: none;
+}
+
+.story-hearder::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,.25), rgba(0,0,0,.6));
+    z-index: 1;
+}
+
+.heo-love-text{
+    margin: auto;
+    text-align: center;
+    z-index: 3;
+}
+
+.heo-love-text p{
+    font-family: Georgia, serif;
+    color: #e4e9dc;
+    letter-spacing: 4px;
+    font-size: 18px;
+    text-transform: capitalize;
+}
+
+.heo-love-text h2{
+    font-family: Georgia, serif;
+    padding: 10px;
+    color: #d8af54;
+    font-size: 3rem;
+    font-weight: 900;
+}
+
+@media (max-width: 38.8rem) {
+    .heo-love-text h2{
+        padding: 15px;
+        font-size: 2rem;
+        font-weight: 800;
+    }
+}
+
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f5f0;
+    color: #342a25;
+}
+
+
+/* Main section */
+
+.location-section {
+    width: 100%;
+    padding: 70px 20px;
+}
+
+
+/* Text content */
+
+.location-content {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.subtitle {
+    color: #a48762;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.location-content h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.description {
+    max-width: 600px;
+    margin: 0 auto 25px;
+    color: #766d65;
+    line-height: 1.8;
+}
+
+
+/* Venue information */
+
+.venue-details {
+    margin-bottom: 25px;
+}
+
+.venue-details h2 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.venue-details p {
+    color: #766d65;
+    line-height: 1.6;
+}
+
+
+/* Main directions button */
+
+.open-map-btn {
+    background: #d8af54;
+    color: white;
+    border: none;
+    padding: 16px 30px;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.open-map-btn:hover {
+   color: #101010;
+   background: #fff;
+}
+
+
+/* Map container */
+
+.map-container {
+    display: none;
+    max-width: 1100px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Show map when active */
+
+.map-container.active {
+    display: block;
+}
+
+
+/* Map heading */
+
+.map-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.map-heading h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 23px;
+}
+
+#close-map-btn {
+    border: none;
+    background: transparent;
+    font-size: 32px;
+    cursor: pointer;
+    color: #65503e;
+}
+
+
+/* Actual Leaflet map */
+
+#map {
+    width: 100%;
+    height: 450px;
+}
+
+
+/* Information under map */
+
+.map-information {
+    padding: 25px;
+    text-align: center;
+}
+
+#location-status {
+    color: #766d65;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.route-information {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.route-information p {
+    color: #8b7055;
+    font-weight: bold;
+}
+
+
+/* Current location button */
+
+#current-location-btn {
+    background: #d8af54;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#current-location-btn:hover {
+    background: lightgray;
+    color: #101010;
+}
+
+#current-location-btn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.map-note {
+    color: #999;
+    font-size: 12px;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+    .location-section {
+        padding: 45px 15px;
+    }
+
+    .location-content h1 {
+        font-size: 32px;
+    }
+
+    #map {
+        height: 350px;
+    }
+
+    .map-heading h2 {
+        font-size: 19px;
+    }
+
+    .map-information {
+        padding: 20px 15px;
+    }
+
+    #current-location-btn {
+        width: 100%;
+    }
+
+}
+
+/* ==== WEDDING LOCATION START ==== */
+.wedding-event{
+    padding: 60px 0;
+    background: #F1F3EE;
+}
+
+.event-flower{
+    width: 80%;
+    margin: 0 auto;
+}
+
+.beauty-flower, .beauty-flower img{
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* MAIN EVENT SECTION */
+.image-location {
+    width: 85%;
+    max-width: 1200px;
+    margin: 100px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+/* EACH EVENT ROW */
+.first-section {
+    display: flex;
+    align-items: center;
+    gap: 65px;
+    width: 100%;
+}
+
+/* IMAGE */
+.image-event {
+    flex: 1 1 50%;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    position: relative;
+}
+
+.image-event img {
+    width: 100%;
+    height: 430px;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.image-event:hover img {
+    transform: scale(1.05);
+}
+
+/* TEXT CONTENT */
+.fist-heading {
+    flex: 1 1 50%;
+    min-width: 0;
+    padding: 20px 0;
+}
+
+.fist-heading h3, .beauty-flower {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: 500;
+    color: #3b302b;
+    margin-bottom: 22px;
+}
+
+.fist-heading > p {
+    font-size: 14px;
+    color: #927b6e;
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+/* DESCRIPTION */
+.fist-heading .text {
+    margin-top: 22px;
+    margin-bottom: 25px;
+}
+
+.fist-heading .text p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #77716d;
+}
+
+/* LOCATION BUTTON */
+.my-button {
+    padding: 13px 30px;
+    background: #d8af54;
+    color: #fff;
+    border: 1px solid #101010;
+    border-radius: 3px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.my-button:hover {
+    background: transparent;
+    color: #657150;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .image-location {
+        width: 90%;
+        gap: 55px;
+    }
+
+    .first-section {
+        gap: 30px;
+    }
+
+    .image-event img {
+        height: 350px;
+    }
+
+    .fist-heading h3 {
+        font-size: 27px;
+    }
+
+    .fist-heading .text p {
+        font-size: 14px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+    .image-location {
+        width: 90%;
+        margin: 60px auto;
+        gap: 50px;
+    }
+
+    .first-section {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .image-event,
+    .fist-heading {
+        width: 100%;
+        flex: none;
+    }
+
+    .image-event img {
+        height: 280px;
+    }
+
+    .fist-heading {
+        padding: 5px 0;
+    }
+
+    .fist-heading h3 {
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+
+    .fist-heading .text {
+        margin-top: 15px;
+    }
+}
+
+/* ==== WEDDING LOCATION END ==== */

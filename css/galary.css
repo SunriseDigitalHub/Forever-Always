@@ -1,0 +1,141 @@
+.story-hearder{
+    position: relative;
+    display: flex;
+    align-items: center;               /* centers the text vertically */
+    padding: 90px 0 0 7%;              /* 90px = header height, 7% = space on the left */
+    background: url(../image/brideandgrrom/gallery_hero_wide.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 70vh;
+    min-height: 420px;
+}
+
+.story-hearder::after{
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 160px;
+    background: linear-gradient(to bottom, rgba(0,0,0,.55), transparent);
+    pointer-events: none;
+}
+
+.heo-love-text{
+    margin: 0 auto;
+    margin-top: 200px;
+    text-align: center;
+    color: #fff;
+}
+
+.heo-love-text h2 {
+  font-family: Great Vibes, cursive;
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.heo-love-text p {
+  font-size: clamp(1rem, 2.4vw, 1.3rem);
+  font-style: italic;
+  color: #e4e9dc;
+  font-weight: 300;
+  margin-bottom: 26px;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.4);
+  background: linear-gradient(to bottom, rgba(0,0,0,.55), transparent);
+
+}
+
+.story-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 1px solid #fff;
+  border-radius: 30px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  transition: background 0.3s, color 0.3s;
+  background: linear-gradient(to bottom, rgba(0,0,0,.55), transparent);
+}
+
+.story-btn i {
+  margin-left: 8px;
+  transition: transform 0.3s;
+}
+
+.story-btn:hover {
+  background: #fff;
+  color: #657150;
+}
+
+.story-btn:hover i {
+  transform: translateY(3px);
+}
+
+
+/* ==== GALARY INAGE START==== */
+.galary-container {
+  padding: 60px 5%;
+  background: #f4f1e8;
+}
+.my-image-flower{
+  margin: 0 auto;
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.my-image-flower img{
+  width: 500px;
+  margin: 0 auto;
+  padding-bottom: 10px;
+}
+
+.my-image-flower h2{
+  font-size: 40px;
+  margin-bottom: 10px;
+  font-family: Great Vibes, cursive;
+  letter-spacing: 7px;
+  color: #d8af54;
+}
+
+.galary-box {
+  max-width: 1100px;
+  margin: 0 auto;
+  columns: 3;            /* photos flow into 3 columns */
+  column-gap: 14px;
+}
+
+.galary-image {
+  margin-bottom: 14px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  break-inside: avoid;   /* stops a photo splitting between two columns */
+}
+
+.galary-image img {
+  width: 100%;
+  height: auto;          /* keeps each photo's real height */
+  display: block;
+  transition: transform 0.4s;
+}
+
+.galary-image:hover img {
+  transform: scale(1.08);
+}
+
+
+/* tablet */
+@media (max-width: 768px) {
+  .galary-box { columns: 2; }
+  .my-image-flower img{ width: 400px; }
+}
+
+@media (max-width: 480px) {
+  .galary-container { padding: 40px 4%; }
+  .galary-box { columns: 1; }
+  .my-image-flower img{ width: 350px; }
+}
+/* ==== GALARY IMAGE END ==== */
