@@ -1,0 +1,35 @@
+/* ===== STORY PAGE HERO TEXT ===== */
+@media (max-width: 64rem){
+    .heo-love-text{ width: 65%; }
+}
+
+/* ===== STORY PAGE HERO: keep the couple visible on small screens ===== */
+@media (max-width: 48rem), (max-aspect-ratio: 1/1){
+    .story-hearder{
+        height: 80svh;
+        min-height: 520px;
+        align-items: flex-end;          /* text goes to the bottom */
+        justify-content: center;
+        padding: 90px 6% 32px;
+        background-position: 70% center; /* moves the picture toward the couple */
+    }
+
+    /* dark band at the bottom so the white text is readable */
+    .story-hearder::before{
+        content: "";
+        position: absolute;
+        left: 0; right: 0; bottom: 0;
+        height: 55%;
+        background: linear-gradient(to top, rgba(0,0,0,.65), transparent);
+        pointer-events: none;
+    }
+
+    .heo-love-text{
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        max-width: 420px;
+    }
+    .heo-love-text h2{ font-size: clamp(2rem, 9vw, 3rem); }
+    .heo-love-text p{ font-size: clamp(.95rem, 4vw, 1.2rem); }
+}
