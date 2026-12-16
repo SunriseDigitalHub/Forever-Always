@@ -1,0 +1,157 @@
+    /* ===== NAVBAR ===== */
+
+/* menu button is hidden on big screens */
+.menu-toggle{
+    display: none;
+}
+
+/* ---- the links no longer fit in one line: they move into a dropdown ---- */
+@media (max-width: 61.5rem){
+
+    header{
+        width: 92%;
+        left: 4%;
+        padding: 0 16px;
+    }
+
+    .logo a{ margin-left: 0; }
+
+    /* order: logo | wedding button | menu button */
+    .my-wed-button{ margin: auto; }
+
+    .menu-toggle{
+        display: block;
+        position: relative;
+        flex-shrink: 0;
+        width: 44px;
+        height: 44px;
+        margin-left: 12px;
+        padding: 0;
+        background: transparent;
+        border: 2px solid currentColor;
+        border-radius: 10px;
+        color: #fff;
+        cursor: pointer;
+        transition: color .4s ease;
+    }
+    header.sticky .menu-toggle{ color: #d8af54; }
+
+    .menu-toggle span{
+        position: absolute;
+        left: 50%;
+        width: 20px;
+        height: 2px;
+        background: currentColor;
+        border-radius: 2px;
+        transform: translateX(-50%);
+        transition: transform .3s ease, opacity .3s ease, top .3s ease;
+    }
+    .menu-toggle span:nth-child(1){ top: calc(50% - 7px); }
+    .menu-toggle span:nth-child(2){ top: calc(50% - 1px); }
+    .menu-toggle span:nth-child(3){ top: calc(50% + 5px); }
+
+    /* button turns into an X when the menu is open */
+    header.menu-open .menu-toggle span:nth-child(1){
+        top: calc(50% - 1px);
+        transform: translateX(-50%) rotate(45deg);
+    }
+    header.menu-open .menu-toggle span:nth-child(2){ opacity: 0; }
+    header.menu-open .menu-toggle span:nth-child(3){
+        top: calc(50% - 1px);
+        transform: translateX(-50%) rotate(-45deg);
+    }
+
+    /* the dropdown holds ONLY the nav list */
+    header .navebar{
+        width: 40%;
+        position: absolute;
+        top: calc(100% + 8px);
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 6px 0;
+        /* background: #F1F3EE; */
+        background: url(../image/bride.png);
+        background-position: center;
+        height: 40vh;
+        background-size: contain;
+        background-repeat: no-repeat;
+        -webkit-backdrop-filter: blur(8px);
+        backdrop-filter: blur(8px);
+        border-radius: 14px;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, .25);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-8px);
+        transition: opacity .3s ease, transform .3s ease, visibility .3s;
+    }
+
+    header .navebar li:hover{
+        background-color: #fff;   
+    }
+
+    header .navebar li:first-child:hover{ 
+        border-radius: 14px 14px 0 0;
+    }
+
+    header.menu-open .navebar{
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+
+    header .navebar li{ border-bottom: 1px solid rgba(255, 255, 255, .1); }
+    header .navebar li:last-child{ border-bottom: none; }
+    header .navebar li a{
+        padding: 14px 24px;
+        text-align: center;
+        color: #fff;
+    }
+    header .navebar li:hover{ color: #d8af54; }
+
+    /* when the header turns cream after scrolling, the dropdown matches */
+    header.sticky .navebar{
+        background: url(../image/groom.png);
+        background-position: center;
+        height: 40vh;
+        background-size: contain;
+        background-repeat: no-repeat;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, .15);
+    }
+
+    
+    header.sticky .navebar li{ border-bottom-color: rgba(0, 0, 0, .08); }
+    header.sticky .navebar li a{ color: #d8af54; }
+    header.sticky .navebar li:hover{ color: #d8af54; }
+    header.sticky .navebar li:first-child:hover{ border-radius: 14px 14px 0 0;}
+
+}
+
+/* ---- phones: smaller logo and button so all three fit in the row ---- */
+@media (max-width: 36rem){
+    header{
+        width: 94%;
+        left: 3%;
+        height: 76px;
+        padding: 0 10px;
+    }
+    .logo img{
+        height: 64px;
+        max-width: 120px;
+        padding: 6px 0;
+    }
+    .my-wed-button{
+        width: auto;
+        padding: 8px 14px;
+        font-size: 15px;
+        letter-spacing: 1px;
+    }
+    .menu-toggle{
+        width: 40px;
+        height: 40px;
+        margin-left: 8px;
+    }
+}
