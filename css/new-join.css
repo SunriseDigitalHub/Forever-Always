@@ -1,0 +1,270 @@
+:root{
+    --u: min(1vw, 1.78vh);
+}
+
+/* ---------- DARK SEE-THROUGH LAYERS (so the text is readable) ---------- */
+.hero-shade::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(to bottom, rgba(0,0,0,.35), rgba(0,0,0,.25) 45%, rgba(0,0,0,.55));
+}
+.hero-shade--warm::before{
+    background:
+        linear-gradient(to top, rgba(0,0,0,.45), transparent 50%),
+        linear-gradient(90deg, rgba(50,35,0,.55), rgba(0,0,0,.2) 60%, rgba(0,0,0,.05));
+}
+
+/* ---------- TEXT LAYER ---------- */
+.hero-text{
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 110px 6% 80px;
+    text-align: center;
+    color: #fff;
+    font-family: 'Playfair Display', 'Times New Roman', serif;
+    pointer-events: none;
+}
+
+/* =========================================================
+   SLIDE 1: "Chika & Honey" (typed title and tagline)
+   ========================================================= */
+.badge-date,
+.badge-tag{
+    position: absolute;
+    top: 110px;
+    padding: .65em 1.1em;
+    background: rgba(255,255,255,.16);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    border-radius: .75em;
+    font-size: max(11px, calc(var(--u) * 1.25));
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    color: #fce967;
+}
+.badge-date{ left: 6%; }
+.badge-tag{ right: 6%; }
+
+.cinema-kicker{
+    font-size: max(12px, calc(var(--u) * 2));
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    margin-bottom: calc(var(--u) * 2.2);
+}
+
+.cinema-title{
+    font-size: max(28px, calc(var(--u) * 5.6));
+    line-height: 1.05;
+    text-transform: uppercase;
+    color: #fce967;
+    text-shadow: 0 2px 14px rgba(0,0,0,.5);
+}
+
+.cinema-sub{
+    margin-top: calc(var(--u) * 2.4);
+    font-size: max(13px, calc(var(--u) * 2.2));
+}
+
+.cinema-title span,
+.cinema-sub span{
+    display: inline-block;
+    white-space: nowrap;
+}
+
+/* =========================================================
+   SLIDE 3: "HAPPY Wedding 2026"
+   ========================================================= */
+.happy-wrap{ padding: 0; }
+
+/* a 16:9 box, centred, that scales with the screen: same layout as the video */
+.happy-comp{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: calc(var(--u) * 100);
+    aspect-ratio: 16 / 9;
+    transform: translate(-50%, -50%);
+    text-align: left;
+}
+.happy-comp > *{
+    position: absolute;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.happy-big{
+    left: 3.1%;
+    top: 23%;
+    font-size: calc(var(--u) * 15.5);        /* HAPPY size */
+    font-weight: 900;
+    line-height: .75;
+    letter-spacing: -.02em;
+    background: linear-gradient(90deg, #e9e0b6, #fff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.happy-script{
+    left: 5%;
+    top: 39%;
+    font-family: 'Mrs Saint Delafield', 'Great Vibes', cursive;
+    font-size: calc(var(--u) * 16);          /* Wedding size */
+    font-weight: 400;
+    line-height: 1;
+    color: #ebc100;
+}
+
+.happy-swash{
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+.happy-swash path{
+    fill: none;
+    stroke: #ebc100;
+    stroke-width: 14;
+    stroke-linecap: round;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+}
+
+.happy-names{
+    left: 49.7%;
+    top: 46.5%;
+    font-size: calc(var(--u) * 2.6);
+    font-weight: 700;
+    color: #ebc100;
+}
+
+.happy-chika{
+    left: 73.5%;
+    top: 66.5%;
+    font-family: 'Great Vibes', cursive;
+    font-size: calc(var(--u) * 3.4);
+    color: #ebc100;
+}
+
+.happy-year{
+    left: 67.5%;
+    top: 70%;
+    font-family: 'Covered By Your Grace', 'Nanum Pen Script', cursive;
+    font-size: calc(var(--u) * 11);
+    line-height: 1;
+    color: #fff;
+    text-shadow: 0 2px 12px rgba(0,0,0,.3);
+}
+
+/* =========================================================
+   ANIMATIONS (they start when a slide appears)
+   ========================================================= */
+@keyframes fadeIn{
+    from{ opacity: 0; }
+    to{ opacity: 1; }
+}
+/* the negative insets keep tall letters and long tails from being clipped */
+@keyframes typeReveal{
+    from{ clip-path: inset(-30% 100% -30% -5%); }
+    to{ clip-path: inset(-30% -10% -30% -5%); }
+}
+@keyframes drawLine{
+    from{ stroke-dashoffset: 1; }
+    to{ stroke-dashoffset: 0; }
+}
+
+/* slide 1: badges fade in, title types in 1s, tagline types in about 5s */
+:is(.carousel-item.active, .carousel-item-next, .carousel-item-prev) .badge-date,
+:is(.carousel-item.active, .carousel-item-next, .carousel-item-prev) .badge-tag,
+:is(.carousel-item.active, .carousel-item-next, .carousel-item-prev) .cinema-kicker{
+    animation: fadeIn 1.8s ease both;
+}
+:is(.carousel-item.active, .carousel-item-next, .carousel-item-prev) .cinema-title span{
+    animation: typeReveal 1s steps(13, end) both;
+}
+:is(.carousel-item.active, .carousel-item-next, .carousel-item-prev) .cinema-sub span{
+    animation: typeReveal 5.2s steps(43, end) .3s both;
+}
+
+/* slide 3: HAPPY fades in, Wedding is written across, the small texts fade in */
+:is(.carousel-item.active, .carousel-item-next, .carousel-item-prev) .happy-big{
+    animation: fadeIn .3s ease both;
+}
+:is(.carousel-item.active, .carousel-item-next, .carousel-item-prev) .happy-script{
+    animation: typeReveal .9s ease-out .2s both;
+}
+:is(.carousel-item.active, .carousel-item-next, .carousel-item-prev) .happy-swash path{
+    animation: drawLine .7s ease-out .15s both;
+}
+:is(.carousel-item.active, .carousel-item-next, .carousel-item-prev) .happy-names,
+:is(.carousel-item.active, .carousel-item-next, .carousel-item-prev) .happy-chika,
+:is(.carousel-item.active, .carousel-item-next, .carousel-item-prev) .happy-year{
+    animation: fadeIn 1.6s ease .25s both;
+}
+
+@media (prefers-reduced-motion: reduce){
+    .hero-text *,
+    .happy-swash path{ animation: none !important; }
+}
+
+/* =========================================================
+   RESPONSIVE (media queries, text only)
+   ========================================================= */
+
+@media (max-width: 48rem){
+    .badge-date,
+    .badge-tag{ top: 96px; }
+}
+
+/* phones held upright (screen taller than wide) */
+@media (max-aspect-ratio: 1/1){
+
+    /* slide 1 */
+    .hero-text{ padding: 110px 7% 90px; }
+    .badge-date,
+    .badge-tag{ font-size: 2.8vw; }
+    .cinema-kicker{ font-size: 3.6vw; margin-bottom: 1em; }
+    .cinema-title{ font-size: 13vw; }
+    .cinema-sub{ font-size: 4.4vw; margin-top: 1em; }
+    .cinema-title span,
+    .cinema-sub span{ white-space: normal; }
+
+    /* slide 3: stacked layout */
+    .happy-wrap{
+        justify-content: center;
+        align-items: flex-start;
+        padding: 100px 7% 80px;
+    }
+    .happy-comp{
+        position: static;
+        width: 100%;
+        aspect-ratio: auto;
+        transform: none;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .happy-comp > *{ position: static; }
+    .happy-swash{ display: none; }
+    .happy-big{ font-size: 21vw; line-height: .9; }
+    .happy-script{ font-size: 25vw; margin-top: -.1em; }
+    .happy-names{ font-size: 4.6vw; margin: .3em 0 0 .3em; }
+    .happy-chika{ font-size: 7vw; align-self: flex-end; margin-top: 1em; }
+    .happy-year{ font-size: 18vw; align-self: flex-end; }
+}
+
+/* phone held sideways (very short screens) */
+@media (max-height: 500px){
+    .hero-text{ padding: 70px 6% 40px; }
+    .cinema-sub{ margin-top: .6em; }
+    .cinema-kicker{ margin-bottom: .6em; }
+}

@@ -1,0 +1,358 @@
+@media (max-width: 89.4rem){                                  
+      .heart{
+        width: 340px;                      /* bigger: change these two */
+        height: 300px;
+    }
+}
+
+@media (max-width: 85rem){                                  
+    .love-section{
+        width: 70%;
+        min-width: 1100px;
+    }
+    .hope p{                                                                        
+        line-height: 1.3;
+    }
+
+}
+
+@media (max-width: 73rem){
+    .love-section{
+        width: 65%;
+        min-width: 1000px;
+    }
+    .hope p{
+        line-height: 1.4;
+        font-size: 14px;
+    }
+    .hope h3{
+        font-weight: 600;
+    }
+    .our-love-story h2{
+        margin-bottom: 40px;
+    }
+} 
+
+@media (max-width: 64rem){
+    .love-section{
+        grid-template-columns: repeat(1, 1fr);
+        min-width: 0;
+        width: 75%;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .text-bg p, .read-more{ 
+        margin: 0 10px;
+    }
+
+    .image-part, .text-first, .text-part{
+        padding: 1rem 0;
+    }
+
+    .hope h3{
+        text-align: center;
+    }
+
+    .new-one-2{
+        text-align: start; 
+    }
+
+    .hope p{
+        font-size: 106.25%;
+    }
+
+    .text-part-1{
+      padding: 0;
+       
+    }
+
+    
+}
+@media (max-width: 600px) {
+    .team-card { flex-basis: 160px; }
+    .team-btn { top: 125px; }
+    .team-btn.prev { left: -10px; }
+    .team-btn.next { right: -10px; }
+}
+
+/* ==== COUPLES-LOVE-STPRY-START ==== */
+@media (max-width: 82.3rem){
+
+    :root{ --space: 40px;}
+
+    .couples-image img{ width: 500px;}
+
+    .heart{
+        width: 320px;                      /* bigger: change these two */
+        height: 280px;
+    }
+
+    .word p {
+        font-size: 12px;
+        line-height: 1.3;
+    }
+    .couples-love-storis{
+        min-height: 800px;
+    }
+
+    .general img {width: 300px;}
+
+}
+
+/* ==== COUPLES-LOVE-STPRY-END ==== */
+
+@media (max-width: 66.6rem) {
+/* ==== COUPLES-LOVE-STPRY-START ==== */
+    .couples-image img{
+        width: 400px;
+    }
+
+    .couples-image{
+        left: 48%;
+    }
+
+    .couples-love-storis{
+        min-height: 700px;
+    }
+
+    .general img{
+        width: 250px;
+    }
+
+    .heart{
+        width: 300px;                      /* bigger: change these two */
+        height: 250px;
+
+    }
+
+    .word p {
+        font-size: 12px;
+        line-height: 1.1;
+    }
+
+    .word strong{
+        font-weight: 500;
+        font-size: 11px;
+    }
+/* ==== COUPLES-LOVE-STPRY-END ==== */
+
+/* ====== HERO INNER START ====== */
+    .slide-content h1{
+        font-size: 4rem;
+    }
+/* ====== HERO INNER ENDS ====== */
+
+/* ==== FOOTER START === */
+    .foter-first{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .socialmedia{
+        display: flex; 
+        justify-content: start;
+
+    }
+
+    .socialmedia span i{
+        padding: 20px 20px;
+    }
+
+    .foter-child{
+       padding: 100px 0;
+    }
+
+    .footer-image-1 img{
+        width: 200px;
+    }
+/* ==== FOOTER START === */
+}
+
+@media (max-width: 61.7rem){
+/* ======== couples-love-storis Start =========== */               
+
+    .couples-love-storis{
+        min-height: 0;
+    }
+
+
+    .prince {
+       margin: 0 auto;
+    }
+
+    .glory{
+        position: static;
+        margin: 0 auto;
+
+     
+    }
+
+    .couples-image{
+        position: static;
+        transform: none;
+        margin: 0 auto;
+    }
+
+    .couples-image2{
+       /* top: 50%; */
+       position: static;
+    }
+
+    .couples-image3{
+        /* top: 50%; */
+        position: static;
+        padding-right: 0;
+
+    }
+
+    .mistake{
+        display: flex;
+        padding: 30px 0 45px 0;
+        align-items: center;
+    }
+
+    .couples-love-storis{
+        padding: 20px 10px;
+    }
+
+    .couples-image3 img{ height: 340px; }  
+
+    .couples-image2 img{ height: 320px; }
+        
+    .glory{ padding: 0; }
+
+    .heart{
+        width: 350px;                      /* bigger: change these two */
+        height: 310px;
+    }
+
+    .word strong {
+        font-weight: 700;
+        font-size: 17px;
+    }
+
+    .word p {
+        font-size: 12px;
+        line-height: 1.3;
+    }
+/* ======== couples-love-storis End =========== */
+
+/* ======= carousel-control Start ========= */
+
+/* ======= carousel-control End ========= */  
+}
+
+/* ==== FOOTER START ==== */
+@media (max-width: 61.5rem) {
+    .footer-image-1 img{
+        width: 150px;
+    }
+
+    .footer-image-2 img{
+        width: 150px;
+    }
+}
+
+@media (max-width:52.5rem) {
+    .foter-first{
+        display: grid;
+        grid-template-columns: 1fr;
+        place-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .foter-second .logo a img{margin: 0 auto;}
+
+    .footer-image-1 img{ width: 210px;}
+
+    .footer-image-2 img{ width: 180px;}
+
+    .foter-child{ padding: 40px 0;}
+
+    .couples-image2 img{ height: auto; }
+
+    .couples-image3 img{ height: auto; } 
+
+    .couples-image img{ width: 500px;}
+
+    .our-love-story{ padding: 30px 0 60px 0;}
+        
+}
+
+@media (max-width: 42.8rem){
+     .heart{
+        width: 300px;                      /* bigger: change these two */
+        height: 260px;
+    }
+
+    .word strong {
+        font-weight: 500;
+        font-size: 15px;
+        padding-bottom: 8px;
+    }
+
+    .couples-image2 img{
+        width: 385px;
+    }
+
+    .couples-image3 img{
+        width: 375px;
+    }
+
+    .couples-image img{ width: 600px;}
+
+    .last h4{ font-size: 15px;}
+
+    .last{ padding: 10px 0;}
+
+    .footer-image-1 img{ width: 180px;}
+
+    .footer-image-2 img{ width: 150px;}
+
+    .foter-first{ gap: 10px;}
+
+    .foter-child{ padding-top: 20px;}
+}
+
+/* ===== HERO CAROUSEL ===== */
+@media (max-width: 48rem){
+    .carousel-control .carousel-control-prev,
+    .carousel-control .carousel-control-next{
+        display: none;               /* phones swipe instead */
+    }
+    .slide-content{ padding: 90px 6% 70px; }
+    .slide-content br{ display: none; }
+}
+
+@media (orientation: portrait){
+    .slide-content h1{ font-size: clamp(2rem, 9vw, 3.5rem); }
+    .slide-content p{ font-size: clamp(1rem, 4vw, 1.5rem); }
+}
+
+/* phone held sideways */
+@media (max-height: 500px){
+    .hero{ min-height: 0; }
+    .slide-content{ padding: 70px 6% 40px; }
+    .slide-content h1{ font-size: 1.8rem; padding: 4px; }
+    .slide-content p{ font-size: .9rem; padding: 4px; }
+    .hero-btn{ padding: .4rem 1rem; font-size: .9rem; margin-top: .4rem; }
+}
+
+@media (max-width: 37.3rem){
+    .footer-image-1 img{ width: 150px;}
+    .footer-image-2 img{ width: 145px;}
+
+}
+
+@media (max-width: 32.4rem){
+    .foter-first{ gap: 5px;}
+    .foter-second h3{ padding: 10px 0;}
+    
+    .last h4{ font-size: 13px;}
+    .footer-image-1 img{ width: 110px;}
+    .footer-image-2 img{ width: 110px;}
+
+}
+
+
