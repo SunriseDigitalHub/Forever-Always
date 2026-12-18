@@ -81,8 +81,47 @@
     margin: 0 0 35px;
 }
 
+/* Venue details start*/
+.venue-details {
+    padding: 25px;
+    background: #f8f6f2;
+    border-radius: 12px;
+    line-height: 1.7;
+}
+
+.venue-details h3 {
+    margin-bottom: 12px;
+    color: #2d2420;
+}
+
+.venue-address {
+    margin-bottom: 22px;
+    color: #666;
+}
+
+.venue-directions {
+    border-top: 1px solid #ddd5ca;
+    padding-top: 18px;
+}
+
+.venue-directions h4 {
+    color: #657150;
+    margin-bottom: 15px;
+}
+
+.venue-directions p {
+    margin-bottom: 14px;
+    color: #555;
+    font-size: 15px;
+}
+
+.venue-directions strong {
+    color: #2d2420;
+}
+/* venue details end*/
+
 /* Venue details */
-.wedding-map-section .venue-details {
+.wedding-map-section {
     max-width: 650px;
     margin: 0 auto 40px;
     padding: 25px 30px;
@@ -91,14 +130,14 @@
     border-radius: 8px;
 }
 
-.wedding-map-section .venue-details h3 {
+.wedding-map-section {
     font-size: 19px;
     font-weight: 600;
     color: #657150;
     margin: 0 0 12px;
 }
 
-.wedding-map-section .venue-details p {
+.wedding-map-section {
     font-size: 15px;
     line-height: 1.8;
     color: #77766e;
@@ -161,7 +200,7 @@
         margin-bottom: 28px;
     }
 
-    .wedding-map-section .venue-details {
+    .wedding-map-section {
         padding: 22px;
         margin-bottom: 30px;
     }
@@ -193,16 +232,16 @@
         margin-bottom: 25px;
     }
 
-    .wedding-map-section .venue-details {
+    .wedding-map-section {
         padding: 20px 16px;
         margin-bottom: 25px;
     }
 
-    .wedding-map-section .venue-details h3 {
+    .wedding-map-section {
         font-size: 17px;
     }
 
-    .wedding-map-section .venue-details p {
+    .wedding-map-section {
         font-size: 13px;
         line-height: 1.7;
     }
