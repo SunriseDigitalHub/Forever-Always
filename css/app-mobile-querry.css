@@ -80,7 +80,7 @@
 
     :root{ --space: 40px;}
 
-    .couples-image img{ width: 500px;}
+    .couples-image img{ width: 300px;}
 
     .heart{
         width: 320px;                      /* bigger: change these two */
@@ -104,7 +104,7 @@
 @media (max-width: 66.6rem) {
 /* ==== COUPLES-LOVE-STPRY-START ==== */
     .couples-image img{
-        width: 400px;
+        width: 260px;
     }
 
     .couples-image{
