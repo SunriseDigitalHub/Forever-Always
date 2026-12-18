@@ -82,6 +82,10 @@
 }
 
 /* Venue details start*/
+.venue-directions p strong{
+    color: #d8af54;
+}
+
 .venue-details {
     padding: 25px;
     background: #f8f6f2;
