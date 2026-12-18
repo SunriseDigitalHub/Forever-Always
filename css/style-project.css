@@ -292,7 +292,7 @@ header.sticky .my-wed-button:hover{
 
 .couples-love-storis{
     position: relative;
-    min-height: 900px;
+    min-height: 1000px;
     padding: var(--space);
     /* background: #F1F3EE; */
     background: #fff;
@@ -359,6 +359,10 @@ header.sticky .my-wed-button:hover{
     transform: translatex(-50%);
     bottom: var(--space);
     z-index: 2;
+}
+
+.couples-image img{
+    width: 90%;
 }
 
 .couples-image2{
