@@ -82,6 +82,7 @@
 }
 
 /* Venue details start*/
+
 .venue-directions p strong{
     color: #d8af54;
 }
@@ -124,16 +125,6 @@
 }
 /* venue details end*/
 
-/* Venue details */
-.wedding-map-section {
-    max-width: 650px;
-    margin: 0 auto 40px;
-    padding: 25px 30px;
-    background: #ffffff;
-    border: 1px solid #e8e6dc;
-    border-radius: 8px;
-}
-
 .wedding-map-section {
     font-size: 19px;
     font-weight: 600;
@@ -141,7 +132,7 @@
     margin: 0 0 12px;
 }
 
-.wedding-map-section {
+.wedding-map-section{
     font-size: 15px;
     line-height: 1.8;
     color: #77766e;
