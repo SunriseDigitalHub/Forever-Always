@@ -77,7 +77,8 @@
         background: url(../image/galary/dreams.png);
         background-position: center;
         height: 40vh;
-        background-size: contain;
+        background-position: bottom;
+        background-size: cover;
         background-repeat: no-repeat;
         -webkit-backdrop-filter: blur(8px);
         backdrop-filter: blur(8px);
@@ -115,9 +116,9 @@
     /* when the header turns cream after scrolling, the dropdown matches */
     header.sticky .navebar{
         background: url(../image/galary/dreams.png);
-        background-position: center;
+        background-position: bottom;
+        background-size: cover;
         height: 40vh;
-        background-size: contain;
         background-repeat: no-repeat;
         box-shadow: 0 12px 30px rgba(0, 0, 0, .15);
     }
