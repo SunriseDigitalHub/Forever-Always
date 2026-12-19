@@ -124,8 +124,14 @@
 
     
     header.sticky .navebar li{ border-bottom-color: rgba(0, 0, 0, .08); }
-    header.sticky .navebar li a{ color: #d8af54; }
-    header.sticky .navebar li:hover{ color: #d8af54; }
+     header.sticky .navebar li a{ 
+        color: #ffff;
+        text-shadow: 0 5px 5px black; 
+    }
+    header.sticky .navebar li a:hover{ 
+        color: #d8af54;
+        text-shadow: none;
+    }
     header.sticky .navebar li:first-child:hover{ border-radius: 14px 14px 0 0;}
 
 }
